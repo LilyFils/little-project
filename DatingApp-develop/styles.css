@@ -1,0 +1,110 @@
+@font-face {
+    font-family: 'Iskra bold';
+    src: url('fonts/IskraCYR-Bold.otf');
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #f0c0d4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.message-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.message {
+    font-family: "Iskra bold", sans-serif;
+    color: rgb(176, 48, 72);
+    font-size: 42px;
+    text-align: center;
+    line-height: 1.35;
+    margin-bottom: 30px;
+}
+
+.image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 45px;
+}
+
+.image-container img {
+    max-width: 420px;
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+.image-container img:hover {
+    transform: scale(1.03);
+}
+
+.buttons-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.button {
+    background-color: rgb(166, 73, 224);
+    border: none;
+    color: white;
+    padding: 16px 34px;
+    text-align: center;
+    font-size: 28px;
+    cursor: pointer;
+    border-radius: 14px;
+    transition: background-color 0.3s ease, transform 0.2s ease, left 0.5s ease, top 0.5s ease;
+    min-width: 190px;
+    white-space: nowrap;
+}
+
+.button:hover {
+    background-color: rgb(140, 50, 200);
+    transform: scale(1.05);
+}
+
+#no-button {
+    position: relative;
+}
+
+@media (max-width: 700px) {
+    .message {
+        font-size: 30px;
+    }
+
+    .buttons-container {
+        gap: 25px;
+    }
+
+    .button {
+        font-size: 22px;
+        min-width: 150px;
+        padding: 14px 24px;
+    }
+}
